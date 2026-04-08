@@ -1,8 +1,5 @@
-cat << 'EOF' > .gitignore
 *.xdmf
 *.h5
 *.png
 __pycache__/
 *.pyc
-EOF
-4. Add your files and commit them:
