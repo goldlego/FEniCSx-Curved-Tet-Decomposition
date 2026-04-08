@@ -24,4 +24,4 @@ mkdir -p ~/Projects/FeniCSx_Script
 echo "========================================================================"
 echo "Setup is completely finished!"
 echo "IMPORTANT: Please CLOSE this Ubuntu terminal and open a new one."
-echo "========================================================================"
+echo "========================================================================"rm
